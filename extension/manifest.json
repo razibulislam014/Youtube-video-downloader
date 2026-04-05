@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YTV Downloader",
+  "version": "2.0",
+  "description": "Advanced YouTube downloader with smart format detection",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://www.youtube.com/*", "http://localhost:3000/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
